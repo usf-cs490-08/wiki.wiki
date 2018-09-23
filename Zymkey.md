@@ -45,4 +45,4 @@ A security module such as Zymbit's Zymkey allows for devices to store private ke
 
 Even if you stored your piece of paper in a locked desk drawer, there are plenty of skillful locksmiths that could **eventually** pick just about any lock... The same goes with secured computing.
 
-Most of our security protocols assume not that someone couldn't break into them at all but instead, that someone could not break them in some reasonable time frame. This is why the best solutions still involve some sort of password updates over a regular time interval.
+Most of our security protocols assume **not that someone couldn't break into them at all but instead, that someone could not break them in some reasonable time frame.** This is why the best solutions still involve some sort of password updates over a regular time interval.
