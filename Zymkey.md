@@ -8,7 +8,7 @@ Establishing a secure connection to anything in computing requires trusted keys.
 
 Here's an example with something we can all relate to; a username & password combination...
 
-#### Public Key == Username
+### Public Key == Username
 A public key is used for users to identify and perform transactions with other users – equivalent to a username.
 
 For instance, if I wanted to send someone else a message on an IM platform, I would need to know their username first. This is public information that can be shared.
@@ -24,7 +24,7 @@ For the same reason why one should never share a username/password combination, 
 
 Would you ever leave your username/password info sitting on a piece of paper on your desk? Well regardless, you shouldn't.
 
-Well then, where should we hide our piece of paper containing login info? 
+Well then, where should we hide our piece of paper containing our login info? 
 
 ### File System == Sitting On Desk
 
@@ -35,7 +35,12 @@ Most file systems do have security features that protect certain files/directori
 
 ### Secured Hardware Modules == Locked Inside Your Desk
 
-A security module such as Zymbit's Zymkey allows for devices to store private keys in a secure location 
+Probably the best place to store your paper containing login info would be inside a locked drawer of your desk. Then, assuming you're the only one holding the keys to that drawer, you're the only one who has easy access to your login info.
 
+A security module such as Zymbit's Zymkey allows for devices to store private keys in a place that isn't your machine's hard-disk (or equivalent) and access them in a secure way. That way, even if your operating system becomes compromised, your keys will not be given up so easily.
 
 ![triple-secure](https://www.zymbit.com/wp-content/uploads/2018/07/trusted-data-from-sensor-to-AWS-IoT-8F.jpg)
+
+## Is Absolute Security Even Possible?
+
+Even if you stored your piece of paper in a locked desk drawer, there are plenty of skillful locksmiths that could **eventually** pick just about any lock... The same goes with secured computing.
