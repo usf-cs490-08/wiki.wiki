@@ -2,7 +2,7 @@
 
 [Learn more](https://www.zymbit.com/securing-raspberrry-pi/)
 
-## Hide Those Keys!
+## Keys?
 
 Establishing a secure connection to anything in computing requires trusted keys. These keys usually take the shape of a very long unique string of characters that is logically bound to a single user. If some other user could gain access to this unique string, it would no longer be safe to use.
 
@@ -16,7 +16,26 @@ For instance, if I wanted to send someone else a message on an IM platform, I wo
 ### Private Key == Username+Password
 A private key is used to validate that a user truly is who they say they are  – equivalent to a username/password combination.
 
-You should never share your username/password with anyone. 
+Obviously you should never share your username/password with anyone.
 
-A security module such as Zymbit's Zymkey will allow us to build a trusted environment using it multi-facet fingerprint as shown in the image below.
+## Protect the Keys!
+
+For the same reason why one should never share a username/password combination, we need to ensure that our private keys are hidden in a secure location...
+
+Would you ever leave your username/password info sitting on a piece of paper on your desk? Well regardless, you shouldn't.
+
+Well then, where should we hide our piece of paper containing login info? 
+
+### File System == Sitting On Desk
+
+Simply storing your login info on your desk, maybe in a stack of other miscellaneous papers is not the greatest idea. Anyone, who has access to your desktop could steal it and make a copy. – Storing your keys on your machine's hard drive can be like leaving your login info on your desk.
+
+Most file systems do have security features that protect certain files/directories using user-level & application-level credentials via the operating system's role-based access control. But, none of these operating systems are bullet-proof so simply trusting our keys to sit on our hard-disk is usually not high enough security for securing thousands of dollars in Bitcoin.
+
+
+### Secured Hardware Modules == Locked Inside Your Desk
+
+A security module such as Zymbit's Zymkey allows for devices to store private keys in a secure location 
+
+
 ![triple-secure](https://www.zymbit.com/wp-content/uploads/2018/07/trusted-data-from-sensor-to-AWS-IoT-8F.jpg)
