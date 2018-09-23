@@ -1,3 +1,3 @@
-**[Overview](https://github.com/usf-cs490-08/wiki/wiki/Overview)**
+**[Overview](https://github.com/usf-cs490-08/wiki/wiki/Home)**
 
 **[Zymkey](https://github.com/usf-cs490-08/wiki/wiki/Zymkey)**
