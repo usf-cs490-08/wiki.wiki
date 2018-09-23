@@ -8,7 +8,7 @@ Establishing a secure connection to anything in computing requires trusted keys.
 
 Here's an example with something we can all relate to; a username & password combination...
 
-### Public Key == Username
+#### Public Key == Username
 A public key is used for users to identify and perform transactions with other users – equivalent to a username.
 
 For instance, if I wanted to send someone else a message on an IM platform, I would need to know their username first. This is public information that can be shared.
